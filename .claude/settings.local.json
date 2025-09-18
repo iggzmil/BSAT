@@ -9,7 +9,8 @@
       "Bash(rm:*)",
       "WebFetch(domain:www.google.com)",
       "WebFetch(domain:www.buckleystautotech.com)",
-      "WebFetch(domain:www.buckleystautotech.com.au)"
+      "WebFetch(domain:www.buckleystautotech.com.au)",
+      "Bash(git remote add:*)"
     ],
     "deny": [],
     "ask": []
