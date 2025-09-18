@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(curl:*)",
+      "Bash(find:*)",
+      "Bash(mv:*)",
+      "Bash(mkdir:*)",
+      "Bash(rm:*)",
+      "WebFetch(domain:www.google.com)",
+      "WebFetch(domain:www.buckleystautotech.com)",
+      "WebFetch(domain:www.buckleystautotech.com.au)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
